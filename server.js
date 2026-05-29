@@ -22,7 +22,7 @@ app.use(session({
 
 // Koneksi Database MySQL
 const db = mysql.createConnection({
-    host: 'localhost',
+    host: '202.10.43.84',
     user: 'scun2656_adam',
     password: 'adam_scu22',
     database: 'scun2656_scuradar'
